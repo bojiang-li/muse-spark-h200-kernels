@@ -1,0 +1,7 @@
+ref/
+__pycache__/
+*.pyc
+*.json
+*.out
+*.log
+profiles/
