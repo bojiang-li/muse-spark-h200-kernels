@@ -1,4 +1,4 @@
-# okc-muse-kernels
+# muse-spark-h200-kernels
 
 My kernels for the Muse Spark Open Kernel Challenge (Meta and Paradigm, kernel track, Oct 22 to Nov 4 2026). Everything runs on one H200 and is timed against SGLang's own kernels by the challenge judge.
 
